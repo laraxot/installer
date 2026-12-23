@@ -1,10 +1,14 @@
 {
     "name": "laraxot/installer",
-    "description": "The Laraxot application installer.",
+    "description": "The Laraxot application installer: package Laravel per installare e inizializzare applicazioni Laraxot.",
     "keywords": [
-        "Laraxot",
+        "installer",
+        "scaffolding",
         "laravel",
-        "installer"
+        "laravel-package",
+        "laraxot",
+        "php",
+        "cli"
     ],
     "homepage": "https://github.com/laraxot/installer",
     "license": "MIT",
